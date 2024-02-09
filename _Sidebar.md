@@ -1,4 +1,4 @@
-# Growing
+# 🪴 Growing
 
 ### 🐻 프로젝트 소개
 - [☁️ 기술 스택](https://github.com/teamGrowing/growing-web/wiki/Tech-Stack)

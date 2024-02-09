@@ -1,9 +1,9 @@
 # Growing
 
-## Project
+**Project**
 
-## 🌱 Conventions
-- [🐈 Git](https://github.com/teamGrowing/growing-web/wiki/Git-Convention)
-- [🧑🏻‍🍳 Naming](https://github.com/teamGrowing/growing-web/wiki/Naming-Convention)
-- [📐 Code Style](https://github.com/teamGrowing/growing-web/wiki/Code-Convention)
-- [🎸 Typesciprt](https://github.com/teamGrowing/growing-web/wiki/Typescript-Convention)
+**🌱 Conventions**
+> - [🐈 Git](https://github.com/teamGrowing/growing-web/wiki/Git-Convention)
+> - [🧑🏻‍🍳 Naming](https://github.com/teamGrowing/growing-web/wiki/Naming-Convention)
+> - [📐 Code Style](https://github.com/teamGrowing/growing-web/wiki/Code-Convention)
+> - [🎸 Typesciprt](https://github.com/teamGrowing/growing-web/wiki/Typescript-Convention)

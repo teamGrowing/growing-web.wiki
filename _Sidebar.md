@@ -1,7 +1,5 @@
 # Growing
 
-**Project**
-
 ### 🌱 Conventions
 - [🐈 Git](https://github.com/teamGrowing/growing-web/wiki/Git-Convention)
 - [🧑🏻‍🍳 Naming](https://github.com/teamGrowing/growing-web/wiki/Naming-Convention)

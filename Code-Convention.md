@@ -1,1 +1,2 @@
-.
+- export default 사용을 줄입니다.
+  - 내용 추가하기: https://yceffort.kr/2020/11/avoid-default-export
